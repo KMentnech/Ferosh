@@ -1,0 +1,7 @@
+name = "thisjustbrewed-demo"
+compatibility_date = "2026-10-01"
+workers_dev = true
+
+# Static assets only: no Worker code, no backend, no database. CSP and other headers come from public/_headers.
+[assets]
+directory = "public"

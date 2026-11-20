@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>This Just Brewed (demo)</title>
+  <meta name="description" content="Demo of a This Just Brewed website: workplace coffee service and an online coffee shop.">
+  <link rel="icon" href="/img/logo-favicon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/js/home.js"></script>
+</head>
+<body data-active="/">
+<main id="main">
+  <section class="hero">
+    <h1>Workplace coffee service in Atlanta</h1>
+    <p>We provide the coffee and the machines. You wow your staff and clients. Weekly cleaning and restocking included.</p>
+    <a class="btn" href="#trial">Start your free trial</a> <a class="btn alt" href="tel:910-650-2895">Call 910-650-2895</a>
+  </section>
+  <div id="today"></div>
+  <section aria-labelledby="h-where"><h2 id="h-where">Where our machines are</h2><div id="slides" class="slides" tabindex="0" aria-label="Recent installs, swipe"></div><div id="dots" class="dots"></div></section>
+  <section class="steps"><h2>Getting started is easy</h2><ol><li><strong>Free trial.</strong> No obligation, sized to your business.</li><li><strong>Enjoy your brew.</strong> We set up the machine and stock fresh beans.</li><li><strong>We clean.</strong> Weekly maintenance and restocking.</li></ol>
+    <form id="trial" class="card trial"><h3>Free trial request (demo)</h3><label>Business name <input name="biz" required></label><label>Email <input type="email" name="email" required></label><button class="btn">Request my trial</button><p id="trialmsg" role="status"></p></form></section>
+  <section aria-labelledby="h-rev"><h2 id="h-rev">What offices say</h2><div id="reviews" class="reviews" tabindex="0" aria-label="Customer reviews, swipe"></div></section>
+  <section aria-labelledby="h-ev"><h2 id="h-ev">Upcoming events</h2><ul id="events" class="events"></ul></section>
+  <section class="shopcta"><h2>Our coffee, at your door</h2><p>The beans we serve, roasted fresh and shipped under the This Just Brewed label.</p><a class="btn" href="/shop.html">Shop coffee</a> <a class="btn alt" href="tel:910-650-2895">Call 910-650-2895</a></section>
+</main>
+</body>
+</html>

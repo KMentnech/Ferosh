@@ -1,0 +1,20 @@
+{
+  "name": "thisjustbrewed-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "This Just Brewed demo: workplace coffee service plus an online coffee shop that drop-ships from the roaster. Browser-only, demo data.",
+  "scripts": {
+    "dev": "wrangler dev --ip 127.0.0.1 --port 8787",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "build": "wrangler deploy --dry-run --outdir dist"
+  },
+  "engines": { "node": ">=22.18" },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.12.0",
+    "vitest": "5.0.3",
+    "wrangler": "4.149.0"
+  }
+}
