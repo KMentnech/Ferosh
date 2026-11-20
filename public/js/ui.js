@@ -19,7 +19,7 @@ export function chrome(active) {
   document.body.insertAdjacentHTML(
     "afterbegin",
     `<div class="ribbon" role="note">Demo, not live. Nothing here takes payment or sends email.</div>
-     <header class="top"><a class="brand" href="/">This Just Brewed</a>
+     <header class="top"><a class="brand" href="/" aria-label="This Just Brewed, home"><img src="/img/mark.png" alt="" width="36" height="52"><span>THIS JUST BREWED</span></a>
      <nav aria-label="Main">${nav}<a class="cartlink" href="/cart.html">Cart <span id="cartcount">0</span></a></nav></header>`,
   );
   document.body.insertAdjacentHTML("beforeend", `<footer class="foot"><p>Call us: <a href="tel:910-650-2895">910-650-2895</a></p><p>Demo by Northvalley Intelligence for This Just Brewed. Atlanta, GA.</p></footer>`);
@@ -27,7 +27,7 @@ export function chrome(active) {
   $("#cartcount").textContent = String(lines.reduce((s, l) => s + l.qty, 0));
 }
 
-// Bag mock-up: simple SVG with the This Just Brewed wordmark and the coffee name.
+// Bag mock-up: simple SVG with the This Just Brewed mark, wordmark and the coffee name.
 export function bagSvg(name, hue = 0) {
   const words = name.split(" ");
   const rows = [];
@@ -45,7 +45,8 @@ export function bagSvg(name, hue = 0) {
   return `<svg viewBox="0 0 200 260" role="img" aria-label="Bag of This Just Brewed ${esc(name)}" xmlns="http://www.w3.org/2000/svg">
     <path d="M30 28 L170 28 L184 244 L16 244 Z" fill="${tones[hue % tones.length]}" stroke="#5a2d1c" stroke-width="3"/>
     <rect x="30" y="28" width="140" height="22" fill="#5a2d1c"/>
-    <text x="100" y="98" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#5a2d1c">This Just Brewed</text>
+    <image href="/img/mark.png" x="81" y="54" width="38" height="54"/>
+    <text x="100" y="128" text-anchor="middle" font-family="Montserrat, system-ui, sans-serif" font-size="10" font-weight="800" fill="#5a3a2e" textLength="116" lengthAdjust="spacingAndGlyphs">THIS JUST BREWED</text>
     ${text}
     <text x="100" y="236" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#5a2d1c">12 OZ</text></svg>`;
 }
