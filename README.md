@@ -1,14 +1,14 @@
-# This Just Brewed demo
+# This Just Brewed
 
-A mobile-first demo for This Just Brewed (Atlanta workplace coffee service): coffee service first, plus an online coffee shop whose orders are drop-shipped by the roaster.
+The website for This Just Brewed, an Atlanta, GA workplace coffee-machine service (getthisjustbrewed.com). Static files only: no backend, no database, no forms, no analytics, no third-party scripts.
 
-Pages: home (hero, "Where our machines are" slideshow, reviews, upcoming events, free-trial form), shop (15 coffees), product, cart, checkout, order hand-off ("What our roaster receives" plus flow diagram), owner area (demo sign-in: add events and slideshow installs).
+The workplace coffee service is the whole offer today. The online shop is "coming soon" (`/shop/`). The partner roaster is never named anywhere on the site.
 
-Demo labels: every page carries a "Demo, not live" ribbon; reviews, events and install captions are marked "sample". Coffee names are generic origins or neutral This Just Brewed blend names; the roaster is never named. Bag images are mock-ups with a text wordmark. Machine photos are from getthisjustbrewed.com.
+## Pages
 
-## Privacy
+`/` home, `/coffee-machines/`, `/coffee-services/`, `/gourmet-coffee/`, `/environmentally-friendly-coffee/`, `/office-coffee-machine-faq/`, `/free-trial/`, `/contact/`, `/privacy-policy/`, `/policy-cookies/`, `/policy-terms-of-use/`, `/shop/` (coming soon), `/404.html`. URLs match the old WordPress site so existing links still land. Free trial and contact use phone and email buttons, not forms.
 
-No backend, no database, no payment, no email, no analytics, no third-party scripts. Cart, order, events and installs live in the browser's localStorage. The owner sign-in is a demo and accepts any input.
+Links are root-absolute (`/styles.css`), so the site works only at a domain root (the custom domain, or `pnpm dev`).
 
 ## Run locally
 
@@ -18,4 +18,14 @@ No backend, no database, no payment, no email, no analytics, no third-party scri
 
 ## Deploy
 
-Cloudflare Worker serving static assets from `public/` (CSP in `public/_headers`). Deploy happens only from `.github/workflows/deploy.yml` on push to `main`, using the org secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`; without them the deploy is skipped. Never deploy from a laptop. Worker name: `thisjustbrewed-demo`.
+`.github/workflows/deploy.yml`, on push to `main`:
+
+- Job `pages`: runs only in `KMentnech/Ferosh`; lint, test, then publishes `public/` to GitHub Pages (`public/CNAME` = getthisjustbrewed.com, `public/.nojekyll`).
+- Job `cloudflare`: preview Worker `thisjustbrewed-demo` from the Northvalley repo; skipped without the Cloudflare secrets.
+
+Never deploy from a laptop. GitHub Pages ignores `public/_headers`, so every page carries the Content-Security-Policy as a `<meta http-equiv>` tag (`frame-ancestors` stays header-only in `_headers`, read by the Cloudflare preview).
+
+## Rules
+
+- The partner roaster must not be named on any page, image text or code. `tests/site.test.js` fails the build if it appears.
+- No inline scripts or styles.

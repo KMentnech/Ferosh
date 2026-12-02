@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "This Just Brewed demo: workplace coffee service plus an online coffee shop that drop-ships from the roaster. Browser-only, demo data.",
+  "description": "This Just Brewed website: workplace coffee-machine service in Atlanta, GA.",
   "scripts": {
     "dev": "wrangler dev --ip 127.0.0.1 --port 8787",
     "lint": "eslint .",
