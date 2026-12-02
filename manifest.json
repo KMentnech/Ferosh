@@ -1,0 +1,1423 @@
+[
+ {
+  "url": "https://getthisjustbrewed.com/",
+  "path": "index.html",
+  "bytes": 184714,
+  "sha256": "639194c963f4f36976f0c11fe1941b3b5c417af587e151bd0153f301c2b53593",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/environmentally-friendly-coffee/",
+  "path": "environmentally-friendly-coffee/index.html",
+  "bytes": 186717,
+  "sha256": "9a43a668f74b9cbb2afb39685125821ef17fcc33789615108785dd7a34dc5134",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/office-coffee-machine-faq/",
+  "path": "office-coffee-machine-faq/index.html",
+  "bytes": 149521,
+  "sha256": "ee42517c54f679f79431e11b77963f4a9248571f9785c902250b37fa7e5bf0c1",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/coffee-machines/",
+  "path": "coffee-machines/index.html",
+  "bytes": 166334,
+  "sha256": "b886d4c104a2477a66ae517461d8459b27a7aef200f8720fc16ce6eea319cdc9",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/policy-cookies/",
+  "path": "policy-cookies/index.html",
+  "bytes": 147593,
+  "sha256": "3919d3f6c09becc5cff0015a28c20b0a2f78fe1b0491a8461ae2562a87419445",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/privacy-policy/",
+  "path": "privacy-policy/index.html",
+  "bytes": 148037,
+  "sha256": "7223857f3d22bca42caf885f2844e2cb959ccd8b6e02a82d4974c29911df027c",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/policy-terms-of-use/",
+  "path": "policy-terms-of-use/index.html",
+  "bytes": 147518,
+  "sha256": "0114d89c6d10c6ab558b16c2101cad2f193f7a7fae0290dd0f1d9feefe12972c",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/gourmet-coffee/",
+  "path": "gourmet-coffee/index.html",
+  "bytes": 164973,
+  "sha256": "f9af76b4ebafc2ae29023f6a6feca5aed2d1d4c2e3373f8243933260f4f69a9f",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/coffee-services/",
+  "path": "coffee-services/index.html",
+  "bytes": 191644,
+  "sha256": "f4038d67622b893d47e98b3ac995f850cbec8fa058b3fc8dab050b055c3b6e15",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/contact/",
+  "path": "contact/index.html",
+  "bytes": 160222,
+  "sha256": "b1ce4ce539a325784baf1317d55183a0358d014e07aac5aefac024f7b25c7da7",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/free-trial/",
+  "path": "free-trial/index.html",
+  "bytes": 164297,
+  "sha256": "bf1561bc7eb85275cf8ed7d755364446768df441e910e85dc2b6dc8c380d7d95",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/office-coffee-machine-faq",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/office-coffee-machine-faq'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/themes/kadence/assets/js/navigation.min.js?ver=1.4.2",
+  "path": "wp-content/themes/kadence/assets/js/navigation.min.js__07775124",
+  "bytes": 20964,
+  "sha256": "3fe97ab2ce8845fcfbe5c9558d0dc7f82edee59bf1d4e2d737ca8420bdb8ecbb",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/2contact-subpage.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+  "path": "wp-includes/js/dist/hooks.min.js__158a3452",
+  "bytes": 5107,
+  "sha256": "fc774906082b59dedcfc55b8ef127783b6d056578ff4586a8ebbdb81bbe286f1",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/xmlrpc.php?rsd",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/show-brochure-All.png",
+  "path": "wp-content/uploads/2023/09/show-brochure-All.png",
+  "bytes": 329192,
+  "sha256": "5c49820b889e65842ba823af2bfde04e398594b1d77c90b8ac0ba39af52e649d",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/logo-white.png.webp",
+  "path": "wp-content/uploads/2025/12/logo-white.png.webp",
+  "bytes": 2976,
+  "sha256": "f3da8341ae5df16bbe6c13cb1a567b5682101684c58c8842f1e711cb5a675383",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/coffee-machines",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/coffee-machines'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/After-the-Free-TrialMachine.jpg",
+  "path": "wp-content/uploads/2022/03/After-the-Free-TrialMachine.jpg",
+  "bytes": 33163,
+  "sha256": "307376a0304c87311d880cd92027e27948ec069bad8e72210791f61599b99f52",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/relaxing-coffee.jpg",
+  "path": "wp-content/uploads/2025/12/relaxing-coffee.jpg",
+  "bytes": 133514,
+  "sha256": "5754ef2a635e60589415a9d9150c1ac0a226f11c16f1e23c3557aea1f3bdf70a",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.33.4",
+  "path": "wp-content/plugins/elementor/assets/css/widget-image.min.css__b90ef38c",
+  "bytes": 214,
+  "sha256": "fb8690e594b2f9b841585895d811e8cb839667a1a63963d1a1cdea11e2aa2abb",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/themes/kadence/assets/css/header.min.css?ver=1.4.2",
+  "path": "wp-content/themes/kadence/assets/css/header.min.css__07775124",
+  "bytes": 25289,
+  "sha256": "923c417d8f206d7741ee3b8a6e648a9765e1cb0b18fd56acb75b9f720aaff272",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/css/widget-video.min.css?ver=3.33.4",
+  "path": "wp-content/plugins/elementor/assets/css/widget-video.min.css__b90ef38c",
+  "bytes": 1243,
+  "sha256": "a70523cb50408132c72e2c22c692e9622fb1038894c74485609e9e7e08492387",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.33.4",
+  "path": "wp-content/plugins/elementor/assets/js/frontend-modules.min.js__b90ef38c",
+  "bytes": 84517,
+  "sha256": "bd13b824cfc5ca8fe5d16b8a6fe5de50afd64ce6dd91131f3a89b39addd5a696",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/office-coffee-people.jpg",
+  "path": "wp-content/uploads/2023/09/office-coffee-people.jpg",
+  "bytes": 258329,
+  "sha256": "1ac2395bbb80e56f120213c21a0d8378ef4c1b85290c4fd450f2c3c1c00ee532",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-3988.css?ver=1795889326",
+  "path": "wp-content/uploads/elementor/css/post-3988.css__3a2e3e72",
+  "bytes": 6063,
+  "sha256": "7c6166851c0032df62936220900754f5c3a894b609d67d88a499bfd2d92cf78d",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Bean-background-pattern.png",
+  "path": "wp-content/uploads/2022/07/Bean-background-pattern.png",
+  "bytes": 147710,
+  "sha256": "b32fdda81997466fb24bd9c29c696c4ac17b00b895f0bd84f99bf80a206365e2",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-22.css?ver=1795888436",
+  "path": "wp-content/uploads/elementor/css/post-22.css__11e8ebb3",
+  "bytes": 1733,
+  "sha256": "9ec6103da7e511514e7119536c75ffb9592a1a9e31370b5f3c73a9ee9ef6a212",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.33.4",
+  "path": "wp-content/plugins/elementor/assets/css/frontend.min.css__b90ef38c",
+  "bytes": 53644,
+  "sha256": "06e84209875d1e31571804879630569f122b42777432c1d13f4f5e582b350858",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1760470465",
+  "path": "wp-content/uploads/elementor/google-fonts/css/robotoslab.css__9c812e2a",
+  "bytes": 22140,
+  "sha256": "44ad2bf1acd932dfe04d98359f1c0018078e7789009fd9a346d49260b04a41d0",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/Cup-Mockup.jpg.webp",
+  "path": "wp-content/uploads/2025/12/Cup-Mockup.jpg.webp",
+  "bytes": 15960,
+  "sha256": "e84534b416868f8df581405ed77a12a667e2b0ea078ad99ec4d495c73aa24857",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/environmentally-friendly-coffee",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/environmentally-friendly-coffee'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/free-trial",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/free-trial'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/logo-favicon.png",
+  "path": "wp-content/uploads/2025/12/logo-favicon.png",
+  "bytes": 2079,
+  "sha256": "7bc701f05d2f6ed245eb270b09ae08e0bf2645899ce37ee743910ba370a79b9d",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/10/landing.jpg",
+  "path": "wp-content/uploads/2023/10/landing.jpg",
+  "bytes": 269769,
+  "sha256": "2765fc5ad7a5ea36b016be0029de0fd7fbc63a9b5d4102fe0d374e59096b0e66",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/",
+  "path": "wp-json/index.html",
+  "bytes": 273478,
+  "sha256": "2fa1cce8fb329b687adea8bf7bbe0797f3454c2b5e05fa94b6112b73c697f61c",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/02/125-mockup2.jpg",
+  "path": "wp-content/uploads/2024/02/125-mockup2.jpg",
+  "bytes": 60799,
+  "sha256": "17f68f8173a9ee5d0b857b7f86a1391fd51376c8e69c8e1475391b776113357a",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/09/sub-page-coffee.jpg",
+  "path": "wp-content/uploads/2022/09/sub-page-coffee.jpg",
+  "bytes": 180313,
+  "sha256": "26d35fc0dd20e169cf6c4d5eac76f4627d4dfd90cbb5c2f629f1b72918604f3c",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/logo-white-150x150.png",
+  "path": "wp-content/uploads/2025/12/logo-white-150x150.png",
+  "bytes": 3463,
+  "sha256": "fb2b4827af1c0e1f253bbee6c83d6c0a5072bf67cb876b906a64f9b979aea4ee",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/04/125-mockup2.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/logo-white.png",
+  "path": "wp-content/uploads/2025/12/logo-white.png",
+  "bytes": 3828,
+  "sha256": "b7edf6a6bbf744cb9558f2e3090a189174cf90242c8377b17509382f0d9f05fd",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+  "path": "wp-includes/js/dist/i18n.min.js__60189b8e",
+  "bytes": 5791,
+  "sha256": "5083905862c2b7aa8a84c4f2313d359d2288fb25fbe1ff577fa7325eff2ed2d9",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.4",
+  "path": "wp-content/plugins/contact-form-7/includes/css/styles.css__e27ffa80",
+  "bytes": 2947,
+  "sha256": "4048fd0e6c44412465449ba4f5c7272349ee1574401cec755d6b8d9c0ccc28dd",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/09/sub-page-background.jpg",
+  "path": "wp-content/uploads/2022/09/sub-page-background.jpg",
+  "bytes": 386421,
+  "sha256": "0caa004fb1b33db3917ed183d6aa4eed5e649e366bc7846ca8311fef6a0a8d3a",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/3988",
+  "path": "wp-json/wp/v2/pages/3988",
+  "bytes": 56775,
+  "sha256": "fac7cde060f1576b62b10fd4c587c66dcbabc8b6939a40020a577438ffc0b4cf",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/Getting-to-Know-youMachine.jpg",
+  "path": "wp-content/uploads/2022/03/Getting-to-Know-youMachine.jpg",
+  "bytes": 20281,
+  "sha256": "d82142ba187c029cfd808966596b71456a1a7efd13f6814ff3f7fffb0a0dfce1",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/Getting-StartedMachine.jpg",
+  "path": "wp-content/uploads/2022/03/Getting-StartedMachine.jpg",
+  "bytes": 33729,
+  "sha256": "9e00904251d277c87ee98f28c78444511b3dbf0d3df18cea4e32f9d13da071a1",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/free-trial.jpg",
+  "path": "wp-content/uploads/2023/09/free-trial.jpg",
+  "bytes": 150846,
+  "sha256": "dc21d889086d36b6b1cbb0cae321f0cd405deb6501ba0076c0c206caacea712b",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/marketing video.mp4",
+  "error": "URL can't contain control characters. '/wp-content/uploads/2025/12/marketing video.mp4' (found at least ' ')"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.4",
+  "path": "wp-content/plugins/contact-form-7/includes/js/index.js__e27ffa80",
+  "bytes": 13452,
+  "sha256": "ddcce687729cb358abf9d0d8e1217a097859be2b0d18c23d7c851b38c87bc9c0",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/Employees.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/ewww-image-optimizer/includes/lazysizes.min.js?ver=831",
+  "path": "wp-content/plugins/ewww-image-optimizer/includes/lazysizes.min.js__345848af",
+  "bytes": 17049,
+  "sha256": "bc74614fa92f608c5a30942335391813a24d7614b05cca4c22649d9de4e09e4b",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.4",
+  "path": "wp-content/plugins/contact-form-7/includes/swv/js/index.js__e27ffa80",
+  "bytes": 12512,
+  "sha256": "29fdd17a7002a2e1bbd9b33adafc53457c64006b5aca8f6e4dbf907de35433ca",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__ab5dddd0",
+  "bytes": 2828,
+  "sha256": "6e7a335dff0b4106c957e6c747e1e99e5dfb5ddb7e7fd14bc5df649227e841f0",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/04/enviroment.jpg",
+  "path": "wp-content/uploads/2023/04/enviroment.jpg",
+  "bytes": 179394,
+  "sha256": "40dd86926d0c75d01bdb2f435714ee0120c6885624cc23868b78a6c87880b4d0",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/09/sub-page-contact.jpg",
+  "path": "wp-content/uploads/2022/09/sub-page-contact.jpg",
+  "bytes": 292081,
+  "sha256": "e1d488e80c3dcbdbf11196e8ecdb4078173c14fe85db46de75c0be8e9b34cd37",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/logo-white-150x150.png.webp",
+  "path": "wp-content/uploads/2025/12/logo-white-150x150.png.webp",
+  "bytes": 2544,
+  "sha256": "57155267e2ee90ce386d6d89ba0443a739ab0bb2e85a1262791e8f58d2c8c080",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/policy-terms-of-use",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/policy-terms-of-use'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/feed/",
+  "path": "feed/index.html",
+  "bytes": 1098,
+  "sha256": "faf3e5c4784ee26832380da111cee7fa763d9c0471240cedeb5285efd2adfe5b",
+  "type": "application/rss+xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.44.0",
+  "path": "wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css__ad6d7b8a",
+  "bytes": 21256,
+  "sha256": "329090666717a9a6ce15b65ef944997bed58fec328ffacbc1eee04d4d6bec45e",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+  "path": "wp-includes/js/jquery/jquery-migrate.min.js__ed1ec5e4",
+  "bytes": 13577,
+  "sha256": "5274f11e6fb32ae0cf2dfb9f8043272865c397a7c4223b4cfa7d50ea52fbde89",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.33.4",
+  "path": "wp-content/plugins/elementor/assets/js/frontend.min.js__b90ef38c",
+  "bytes": 31880,
+  "sha256": "2464e81935f8e354704bfd7c9dc5b722b7c2c3456f325be881556bf351f762e0",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/themes/kadence-child/fonts/Montserrat.otf",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/themes/kadence/style.css?ver=7.1.5",
+  "path": "wp-content/themes/kadence/style.css__d1fe3dbf",
+  "bytes": 1348,
+  "sha256": "f042f71c024ad030ef881232b986174d3828964d33184a69c28cf8f90bd84ce2",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/themes/kadence/assets/css/global.min.css?ver=1.4.2",
+  "path": "wp-content/themes/kadence/assets/css/global.min.css__07775124",
+  "bytes": 27748,
+  "sha256": "6b442f2a5a16bccc8fc482d1914c6fb22e79a2b9b1e15ae66e7c9e80cd9429c7",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/Cup-Mockup.jpg",
+  "path": "wp-content/uploads/2025/12/Cup-Mockup.jpg",
+  "bytes": 57127,
+  "sha256": "02a6970149b9aedc223c4a309db3db6491a953404f4c35d7202cf4d5b0ec57ba",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/privacy-policy",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/privacy-policy'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/policy-cookies",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/policy-cookies'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/gourmet-coffee",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/gourmet-coffee'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/Machine-2.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+  "path": "wp-includes/js/jquery/ui/core.min.js__f16cc6b0",
+  "bytes": 18674,
+  "sha256": "b7a27a4b4abfc300eaf7d9151afeef8df2663d98586e38f59f91bbe98ef30af7",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/05/Beans2.png",
+  "path": "wp-content/uploads/2022/05/Beans2.png",
+  "bytes": 2179,
+  "sha256": "bed233350cb7422f3d40af914460c078597b2ebed65dd57c0387f84a2b357f95",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/Cup-Mockup-300x279.jpg",
+  "path": "wp-content/uploads/2025/12/Cup-Mockup-300x279.jpg",
+  "bytes": 11307,
+  "sha256": "8d1a4c5905267b466fa138ec13b4da9a3dacf9a0bce2820fb826a443e053eec8",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/325-counter.jpg",
+  "path": "wp-content/uploads/2023/09/325-counter.jpg",
+  "bytes": 55632,
+  "sha256": "57e9ae908bbcec7c20a975d4c7733e4400543008a2b1d12dbb70598102aec34a",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/contact",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/contact'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Bean-Background.jpg",
+  "path": "wp-content/uploads/2022/07/Bean-Background.jpg",
+  "bytes": 196052,
+  "sha256": "a63ad72872e2ac3acd17032e89bf77d85fd276c3d42b5eaa50bdf28e8ca1b6f2",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/ConditionsMachine.jpg",
+  "path": "wp-content/uploads/2022/03/ConditionsMachine.jpg",
+  "bytes": 47104,
+  "sha256": "a19ce7ef822a895f39789bf25eb96d35788f47e53da4eda5dbfb943b5727abf2",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/coffee-services",
+  "error": "[Errno 21] Is a directory: '/private/tmp/claude-501/-Users-feroshjacob-code-main/06d9f1b7-635e-4f25-a8a3-1749b4c5abf7/scratchpad/site-backup/site/coffee-services'"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/themes/kadence/assets/css/footer.min.css?ver=1.4.2",
+  "path": "wp-content/themes/kadence/assets/css/footer.min.css__07775124",
+  "bytes": 19929,
+  "sha256": "8e073c256cf3d2798bff270bb122c32a75fe5860e82200b5e1ace4bccf8084ac",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/Machine-1.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/shutterstock_671883610.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/03/office-coffee.jpg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.33.4",
+  "path": "wp-content/plugins/elementor/assets/js/webpack.runtime.min.js__b90ef38c",
+  "bytes": 5667,
+  "sha256": "ed708761fb4c8d2d84a25bc64a6e36eb09d35a448bd0967c2cda4af313898ef7",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2F",
+  "path": "wp-json/oembed/1.0/embed__564c941f",
+  "bytes": 2626,
+  "sha256": "aa7db7947aca2f884bfd334855762f3ee84962a77d8e5c672c500bc10a8c598a",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1760470461",
+  "path": "wp-content/uploads/elementor/google-fonts/css/roboto.css__637913b9",
+  "bytes": 98298,
+  "sha256": "418df45bf6ba75cff11d93471bed06ed8b542459f1a67f8f7e4c1106677372bc",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/themes/kadence/assets/css/content.min.css?ver=1.4.2",
+  "path": "wp-content/themes/kadence/assets/css/content.min.css__07775124",
+  "bytes": 34362,
+  "sha256": "c229104ed2bc8870130b0b0c5c5f0fd1a6e8b4e0366b508851bc22b54ebdd6b9",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+  "path": "wp-includes/js/jquery/jquery.min.js__c8a53ae4",
+  "bytes": 87553,
+  "sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf",
+  "type": "text/javascript"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/comments/feed/",
+  "path": "comments/feed/index.html",
+  "bytes": 769,
+  "sha256": "5339d9e15f123d914ac9dd4755cd334b5480193c0f888426c488b1c7918b1a47",
+  "type": "application/rss+xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/Cup-Mockup-300x279.jpg.webp",
+  "path": "wp-content/uploads/2025/12/Cup-Mockup-300x279.jpg.webp",
+  "bytes": 6064,
+  "sha256": "f852b468e6045f885a6739d0e4dfe72f59139df6a79cbd0e7a1b04634bc6036d",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/09/sub-page-machines.jpg",
+  "path": "wp-content/uploads/2022/09/sub-page-machines.jpg",
+  "bytes": 177393,
+  "sha256": "1e524d4b82e1c4bed7a76aec2f1c916a08248478ce673cdf43d877960eb70c35",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/05/Eco-Coffee.jpg",
+  "path": "wp-content/uploads/2022/05/Eco-Coffee.jpg",
+  "bytes": 45354,
+  "sha256": "14baf440ef66530f6a61be616e945f6a3262dde6a39d49602deab9d577ef0e94",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fenvironmentally-friendly-coffee%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__c4d12981",
+  "bytes": 2938,
+  "sha256": "bc714b92e4192999c67120af3329e14fabeca6aebad988077f99b5be02d7d85a",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-455.css?ver=1795888436",
+  "path": "wp-content/uploads/elementor/css/post-455.css__11e8ebb3",
+  "bytes": 2906,
+  "sha256": "7a4dfc522f25b19945cdb4ce03acb82d47d5199f38f14279db9cee4cf95af6b1",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/455",
+  "path": "wp-json/wp/v2/pages/455",
+  "bytes": 59165,
+  "sha256": "02fc16479f7ffac5b37387e3b0147542b05ec9d7e6d79cf5593da40f41c06ad0",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/05/Eco-Coffee-300x300.jpg",
+  "path": "wp-content/uploads/2022/05/Eco-Coffee-300x300.jpg",
+  "bytes": 12627,
+  "sha256": "b2d601be0a390e3d405fab25658bf9dc4dbf02394ce0bd0c2679f77294de858f",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/05/Eco-Coffee-300x300.jpg.webp",
+  "path": "wp-content/uploads/2022/05/Eco-Coffee-300x300.jpg.webp",
+  "bytes": 7076,
+  "sha256": "a235cf34d659aac604a1dae21a1d7da7f6218a64c632ba1ab7d0c3db35794c12",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/05/Eco-Coffee.jpg.webp",
+  "path": "wp-content/uploads/2022/05/Eco-Coffee.jpg.webp",
+  "bytes": 12664,
+  "sha256": "fa047fdddb0e7c66c2e8fbae3eda0c315dd98e2a3fad8b181efc20c96df0921c",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/05/Eco-Coffee-150x150.jpg",
+  "path": "wp-content/uploads/2022/05/Eco-Coffee-150x150.jpg",
+  "bytes": 4604,
+  "sha256": "c7a68ee495c5904e838e8d9499594485ece933463fbcf91cc81aebc093f0727b",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fenvironmentally-friendly-coffee%2F",
+  "path": "wp-json/oembed/1.0/embed__29164209",
+  "bytes": 2738,
+  "sha256": "740339a83c6277dc2a189e52ca25933092ed187856c6a24aaaeedc9a1e879f27",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/05/Eco-Coffee-150x150.jpg.webp",
+  "path": "wp-content/uploads/2022/05/Eco-Coffee-150x150.jpg.webp",
+  "bytes": 2678,
+  "sha256": "82b5925353a4a44b336d4be96943def43fde36841929ba503e3d94642ffab85e",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=455",
+  "path": "index.html__6ff8bb51",
+  "bytes": 186717,
+  "sha256": "9a43a668f74b9cbb2afb39685125821ef17fcc33789615108785dd7a34dc5134",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/1709",
+  "path": "wp-json/wp/v2/pages/1709",
+  "bytes": 19572,
+  "sha256": "43778715da342c560ca5be82805f499b31a8c30c71aea5c2bb6daf99ad83f8b2",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-1709.css?ver=1795926263",
+  "path": "wp-content/uploads/elementor/css/post-1709.css__22e70aa8",
+  "bytes": 1725,
+  "sha256": "6fceb5afe1acc8441e3253333505e0ed9d99785b030bcd5ae627a62b8548f560",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=1709",
+  "path": "index.html__0d1458d1",
+  "bytes": 149521,
+  "sha256": "ee42517c54f679f79431e11b77963f4a9248571f9785c902250b37fa7e5bf0c1",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Foffice-coffee-machine-faq%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__142f8db6",
+  "bytes": 2842,
+  "sha256": "2521c8badf14fe50600b61cffaa8aeec28a8208c41261c58f6c87494b5f9f194",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Foffice-coffee-machine-faq%2F",
+  "path": "wp-json/oembed/1.0/embed__640327db",
+  "bytes": 2642,
+  "sha256": "4adc95fd81021952f20ad1b7ce32c493e2b8348ba7e3910a5d33c8222780b17c",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/577",
+  "path": "wp-json/wp/v2/pages/577",
+  "bytes": 33836,
+  "sha256": "e4d66baad84030801c8c75de08b93b6668c5fa3b9831cee2326ce809b5964916",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/02/Machines-125.png",
+  "path": "wp-content/uploads/2024/02/Machines-125.png",
+  "bytes": 27588,
+  "sha256": "f9cab6c82c52c71046e5dab1ccc7ede42876d7e990c526d6a83d503227c5771f",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/02/Machines-125-100x300.png",
+  "path": "wp-content/uploads/2024/02/Machines-125-100x300.png",
+  "bytes": 11999,
+  "sha256": "14b0ccd38799e27c63971581488291279503216255ef839451543377b5b67448",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/550-100x300.png.webp",
+  "path": "wp-content/uploads/2023/09/550-100x300.png.webp",
+  "bytes": 11156,
+  "sha256": "3b9375540ff0510393c3614f83078059b5ef37f7daa5c5f3c016048440d71f09",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/550.png",
+  "path": "wp-content/uploads/2023/09/550.png",
+  "bytes": 29390,
+  "sha256": "f5d268e0bfe4f5e97c0af9b078a362f1b9fcab58f611bb6a6e586bc660c28d2c",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/325-counter.jpg.webp",
+  "path": "wp-content/uploads/2023/09/325-counter.jpg.webp",
+  "bytes": 15514,
+  "sha256": "f66cd8c45181a156bbefeed9890a5e9aa8d09aff49c9b43dafff2658af0a7295",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fcoffee-machines%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__8791c82e",
+  "bytes": 2849,
+  "sha256": "1a9eed576ccafcc5eb040eea8531e234b6793361f025ed9b0260ac96b8062c1f",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=577",
+  "path": "index.html__011c1911",
+  "bytes": 166334,
+  "sha256": "b886d4c104a2477a66ae517461d8459b27a7aef200f8720fc16ce6eea319cdc9",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/02/Machines-125.png.webp",
+  "path": "wp-content/uploads/2024/02/Machines-125.png.webp",
+  "bytes": 18560,
+  "sha256": "89e0d3a2e3f1629aefbbf0b4815bedce993f5b6937cc37cd4f34777a443cd7de",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/325-counter-300x150.jpg.webp",
+  "path": "wp-content/uploads/2023/09/325-counter-300x150.jpg.webp",
+  "bytes": 5930,
+  "sha256": "1ecb763fd4d8bc098c940aa6c9362eb5a7d5323e9fe436ab487e682dc670280d",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fcoffee-machines%2F",
+  "path": "wp-json/oembed/1.0/embed__09c96f44",
+  "bytes": 2649,
+  "sha256": "2e4a1cef15decf2c0248e312a03d83d9fed7ab1ad07a2abeafe9bda99a806e17",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/3503-100x300.png",
+  "path": "wp-content/uploads/2023/09/3503-100x300.png",
+  "bytes": 18043,
+  "sha256": "ad08c688cf1f66207d061fc1e22eb247881cdf88f3d8c9ac9e4ea72862797d15",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/550-100x300.png",
+  "path": "wp-content/uploads/2023/09/550-100x300.png",
+  "bytes": 16232,
+  "sha256": "480d63198a09def53827e9fa76cd39cdefc0a6d6251dec57d093aa028a283a9b",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-577.css?ver=1795908307",
+  "path": "wp-content/uploads/elementor/css/post-577.css__5b15d65c",
+  "bytes": 4369,
+  "sha256": "658e1b0cdf7c1432eb1d5309f1cc7a8cebdba9d7c2869ad0ac7033144f43141e",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/550.png.webp",
+  "path": "wp-content/uploads/2023/09/550.png.webp",
+  "bytes": 19220,
+  "sha256": "0f7c0d5a3a4be6a9f8f19f6c219a386900d8249da896cec49a84416cb984d954",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/325-counter-300x150.jpg",
+  "path": "wp-content/uploads/2023/09/325-counter-300x150.jpg",
+  "bytes": 10065,
+  "sha256": "84e21718e84b9fcc705afdf8bb33751fe5a982dae4a9138611425142a6b0e964",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/02/Machines-125-100x300.png.webp",
+  "path": "wp-content/uploads/2024/02/Machines-125-100x300.png.webp",
+  "bytes": 8178,
+  "sha256": "c0908c962cf534041b0066c482969f3d835929937dd9921d7910972fa3d9272e",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/3503-100x300.png.webp",
+  "path": "wp-content/uploads/2023/09/3503-100x300.png.webp",
+  "bytes": 11864,
+  "sha256": "c81b07bc85ca8960bbb40e2eac0f94c163614233474bbf0563c3abb416b8ea23",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/3503.png.webp",
+  "path": "wp-content/uploads/2023/09/3503.png.webp",
+  "bytes": 22918,
+  "sha256": "d7901365033024de9c8be05368117120e99aa1c35818e93ecae6dd2308fbe8f8",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2023/09/3503.png",
+  "path": "wp-content/uploads/2023/09/3503.png",
+  "bytes": 37072,
+  "sha256": "a521d7f7ec539ee593de19cd13f1e5952f252179e638cb766643bcdef812936b",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fpolicy-cookies%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__d3167fda",
+  "bytes": 2873,
+  "sha256": "f26d71e125ddb81ae484a5f51f55fdc50377b6d6bbb76243474b64239b93a2ad",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=4338",
+  "path": "index.html__d23fc868",
+  "bytes": 147593,
+  "sha256": "3919d3f6c09becc5cff0015a28c20b0a2f78fe1b0491a8461ae2562a87419445",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fpolicy-cookies%2F",
+  "path": "wp-json/oembed/1.0/embed__553133a1",
+  "bytes": 2671,
+  "sha256": "86ad6466e9626159427ff173635620af31c75e6916f9b106152b0d39948a816f",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-4338.css?ver=1795962701",
+  "path": "wp-content/uploads/elementor/css/post-4338.css__3734a77d",
+  "bytes": 1066,
+  "sha256": "3903390d2868aaf516f7b9b7cf2580424c5002c8a461bc33cc3930dfddf62845",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/4338",
+  "path": "wp-json/wp/v2/pages/4338",
+  "bytes": 17589,
+  "sha256": "b810612f845cae768ecfb8694f836f3c0adc03de13988cf62b56cc7dd6065c59",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=4333",
+  "path": "index.html__726fdad1",
+  "bytes": 148037,
+  "sha256": "7223857f3d22bca42caf885f2844e2cb959ccd8b6e02a82d4974c29911df027c",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/4333",
+  "path": "wp-json/wp/v2/pages/4333",
+  "bytes": 17919,
+  "sha256": "d5234a86019f8466996e4686533415abd6bf185440d63fa482de999dd10cfdb6",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fprivacy-policy%2F",
+  "path": "wp-json/oembed/1.0/embed__8f774710",
+  "bytes": 2671,
+  "sha256": "de589ebb4819be428d51da8ac8c5220a9956b96d63f5727faf0c622673b72eca",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fprivacy-policy%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__7a4592e0",
+  "bytes": 2873,
+  "sha256": "de9c460f2d9fa386b85717ca7e5c4319934e7e299d317cd4de51ca528071fb41",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-4333.css?ver=1795962702",
+  "path": "wp-content/uploads/elementor/css/post-4333.css__cb2e995a",
+  "bytes": 1066,
+  "sha256": "ee90df31d9bdc2c9871cfe4fb662a1b2323c33f89952ee82fdc8a3ff00065637",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/4339",
+  "path": "wp-json/wp/v2/pages/4339",
+  "bytes": 17446,
+  "sha256": "04b875d9f7c45eef1a6647917e471f7168151ef3a1774e092d3e23d771482e6b",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fpolicy-terms-of-use%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__472d7193",
+  "bytes": 2898,
+  "sha256": "b02e1ebf6233ff0458dd8cc07cc022969411004d795af6ea706a618d31d2221f",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-4339.css?ver=1795962702",
+  "path": "wp-content/uploads/elementor/css/post-4339.css__cb2e995a",
+  "bytes": 1066,
+  "sha256": "ded45a6f0996616fec3ace10ad08a7dc73098bf35b1effe6cec877eece640cb6",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fpolicy-terms-of-use%2F",
+  "path": "wp-json/oembed/1.0/embed__ec280886",
+  "bytes": 2696,
+  "sha256": "6257d4fa98227bc3df17bf503c410cf5eb0314031ef92ee4988980706d31dbc4",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=4339",
+  "path": "index.html__180bd389",
+  "bytes": 147518,
+  "sha256": "0114d89c6d10c6ab558b16c2101cad2f193f7a7fae0290dd0f1d9feefe12972c",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/fresh-coffee-beans.jpg",
+  "path": "wp-content/uploads/2022/07/fresh-coffee-beans.jpg",
+  "bytes": 228780,
+  "sha256": "0555cf13d04272d2938bbcfe2afbdb50d0b5324fb0e560fa9d6a9c9c06f7dedd",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-4.png.webp",
+  "path": "wp-content/uploads/2022/07/Coffee-4.png.webp",
+  "bytes": 4864,
+  "sha256": "77bdbab9632dc175c5f7d9dbe3b73a25f16311834e2172755a5f391c726912a1",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-3.png",
+  "path": "wp-content/uploads/2022/07/Coffee-3.png",
+  "bytes": 10511,
+  "sha256": "c7655bac350aff4bf658f0f1488641bb9c9e476c8b41c972980f45205ba20511",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/fresh-coffee-beans.jpg.webp",
+  "path": "wp-content/uploads/2022/07/fresh-coffee-beans.jpg.webp",
+  "bytes": 68584,
+  "sha256": "daa91559713a8290c1add26de3c807e075ca01148c592e49ad2836c440c76226",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-9.png.webp",
+  "path": "wp-content/uploads/2022/07/Coffee-9.png.webp",
+  "bytes": 4144,
+  "sha256": "acd16a3ecc1019c821b4d3ccee2a136c6fa8834e561050c8c22167cb227ba5eb",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-5.png.webp",
+  "path": "wp-content/uploads/2022/07/Coffee-5.png.webp",
+  "bytes": 4024,
+  "sha256": "87d425f9cef5aaed2728aeb4b7ee538be8aaa3702cebfec3d7c9bdff1dbb00fc",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-6.png",
+  "path": "wp-content/uploads/2022/07/Coffee-6.png",
+  "bytes": 6731,
+  "sha256": "0c9484c8356aac345cff21f9523dd49f2091a6e083d92e0d623569e5c5fe5082",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-2491.css?ver=1795909741",
+  "path": "wp-content/uploads/elementor/css/post-2491.css__25253df8",
+  "bytes": 2792,
+  "sha256": "dbe9fd4fdf56c8c96432c9ede10860800de0b7066f0d67bb9bc53279acb7ddb3",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=2491",
+  "path": "index.html__ba61dcde",
+  "bytes": 164973,
+  "sha256": "f9af76b4ebafc2ae29023f6a6feca5aed2d1d4c2e3373f8243933260f4f69a9f",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-2.png",
+  "path": "wp-content/uploads/2022/07/Coffee-2.png",
+  "bytes": 10286,
+  "sha256": "7e7196b5eaff332ec91cb459654868676af4197a020d912ceba2845d39a44bac",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/fresh-coffee-beans-768x512.jpg",
+  "path": "wp-content/uploads/2022/07/fresh-coffee-beans-768x512.jpg",
+  "bytes": 67740,
+  "sha256": "f5f9699adaf34bad997f153f7e4e0fed6d34c50fae91c2a708fb50a936bd472e",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-4.png",
+  "path": "wp-content/uploads/2022/07/Coffee-4.png",
+  "bytes": 8317,
+  "sha256": "7c1a43fcc52cfb42cca663ca168e2b1296ec6c8633690a5806e79e9584d4ab6d",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-8.png.webp",
+  "path": "wp-content/uploads/2022/07/Coffee-8.png.webp",
+  "bytes": 6874,
+  "sha256": "2c9158e710f46232c7156846caeecfd65322cc58927849d9320e7129954e9ea9",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-2.png.webp",
+  "path": "wp-content/uploads/2022/07/Coffee-2.png.webp",
+  "bytes": 6764,
+  "sha256": "41b2707f139edd15180cc526baaf1830c47e3ac0b7f5421139af7f7650376814",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-1.png.webp",
+  "path": "wp-content/uploads/2022/07/Coffee-1.png.webp",
+  "bytes": 5400,
+  "sha256": "885b4591daec6c24dd99c5136730414d0895c19844a62bbe6f3c7b420576e4dd",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/01/coffee-11-seasonal.png.webp",
+  "path": "wp-content/uploads/2024/01/coffee-11-seasonal.png.webp",
+  "bytes": 4260,
+  "sha256": "5ae21803a20c2b712845a7af5ef364f83eedcd6b0d1ce2c457e5d78c630b6e0c",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-9.png",
+  "path": "wp-content/uploads/2022/07/Coffee-9.png",
+  "bytes": 6519,
+  "sha256": "f93553e3714327d8311f556f6a1c0c6d5ea508d59bd2d8cf9803a079f661b969",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-6.png.webp",
+  "path": "wp-content/uploads/2022/07/Coffee-6.png.webp",
+  "bytes": 4102,
+  "sha256": "13d19e153582b001ceff3ec8600dc58efd9f211ee027191cb7c1652b37fa8c2e",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/fresh-coffee-beans-300x200.jpg.webp",
+  "path": "wp-content/uploads/2022/07/fresh-coffee-beans-300x200.jpg.webp",
+  "bytes": 10782,
+  "sha256": "0fd070c5664d50d0d820d00f19cf1198a1442042fa9aaff38521d7067a557dbb",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/fresh-coffee-beans-300x200.jpg",
+  "path": "wp-content/uploads/2022/07/fresh-coffee-beans-300x200.jpg",
+  "bytes": 15435,
+  "sha256": "71006bc03f0b65b0df52dc23d2410c923a82692296d03cb943cb288be3172165",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-7.png",
+  "path": "wp-content/uploads/2022/07/Coffee-7.png",
+  "bytes": 5967,
+  "sha256": "14d89dd8c428fd422bb795d791ccc9d08d85e00f2a06884cc5af811f4d42fcf9",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/01/coffee-11-seasonal.png",
+  "path": "wp-content/uploads/2024/01/coffee-11-seasonal.png",
+  "bytes": 6963,
+  "sha256": "8feb83b3a37191b4aeac18b10ba68d47f4c2ccc9f0c1f78b588b851d71500f29",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-8.png",
+  "path": "wp-content/uploads/2022/07/Coffee-8.png",
+  "bytes": 10905,
+  "sha256": "051174bccc99acc343b314f7b66b2b4473898be8dd8dca3ddb5512695d31cf7b",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-3.png.webp",
+  "path": "wp-content/uploads/2022/07/Coffee-3.png.webp",
+  "bytes": 6332,
+  "sha256": "bc24cf9ec2c1192289808d260cb04ed77b2cf10863d3eaa2f5bbe53799e76531",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-1.png",
+  "path": "wp-content/uploads/2022/07/Coffee-1.png",
+  "bytes": 9003,
+  "sha256": "d74f6cb91c7186b2e2323ab0676292c2f33dd2234cb726777ce5c9ca003854dd",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/2491",
+  "path": "wp-json/wp/v2/pages/2491",
+  "bytes": 29272,
+  "sha256": "74965bc42e3d1405ceb2925f03e1346388a7f825bec9b0c2d3b2df88153f9ac5",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-5.png",
+  "path": "wp-content/uploads/2022/07/Coffee-5.png",
+  "bytes": 5689,
+  "sha256": "5c2ddd948072f8c7a9b5997248072a63e0892e5aca9173c6d40af698901539f6",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-7.png.webp",
+  "path": "wp-content/uploads/2022/07/Coffee-7.png.webp",
+  "bytes": 3808,
+  "sha256": "92b01e0bd12c617b03920345c0b7db23fe4c6474388dfd246d92e7afab0271f3",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/fresh-coffee-beans-768x512.jpg.webp",
+  "path": "wp-content/uploads/2022/07/fresh-coffee-beans-768x512.jpg.webp",
+  "bytes": 41508,
+  "sha256": "4b021286c14ebbb9d6174d19da073822b9bcd90f1729c64ac30e32ed225d1c1d",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fgourmet-coffee%2F",
+  "path": "wp-json/oembed/1.0/embed__a425ffe6",
+  "bytes": 2645,
+  "sha256": "fa9ff67e17847694065ced45b98e43f752431613522b1eaa895df1f158008dce",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fgourmet-coffee%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__d541bd77",
+  "bytes": 2845,
+  "sha256": "e181486a5eb58cf336981a4fe6e536128549ceb9eacef3899e2aa7b1df821f97",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=2489",
+  "path": "index.html__e4c9ca92",
+  "bytes": 191644,
+  "sha256": "f4038d67622b893d47e98b3ac995f850cbec8fa058b3fc8dab050b055c3b6e15",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/environment.jpg.webp",
+  "path": "wp-content/uploads/2022/07/environment.jpg.webp",
+  "bytes": 9940,
+  "sha256": "43553494fa00f32a152019b19b47066923c7613af0121cf8d2391232fb6aa727",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-2489.css?ver=1795962701",
+  "path": "wp-content/uploads/elementor/css/post-2489.css__3734a77d",
+  "bytes": 4239,
+  "sha256": "0df805bb9245d93b1d060c36cac8fe12fbdcbd745d6b78316a5eeb9a1afb10e8",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/2489",
+  "path": "wp-json/wp/v2/pages/2489",
+  "bytes": 60740,
+  "sha256": "98572b0bf46b7300fbc7f6cef46de547654462eca27de794cf5aaf65ed5c20dc",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/no-work-required.jpg.webp",
+  "path": "wp-content/uploads/2022/07/no-work-required.jpg.webp",
+  "bytes": 10608,
+  "sha256": "6e340e35f27aee34e01a56bbe3f53243a7fce8c8f19602eb7307b08727ccdbde",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/02/All3.png.webp",
+  "path": "wp-content/uploads/2024/02/All3.png.webp",
+  "bytes": 160796,
+  "sha256": "beb3858e985b4dc991da189a8c543b9fa08f73f28322b82c59e4e42a0090c80d",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/happy-staff.jpg",
+  "path": "wp-content/uploads/2022/07/happy-staff.jpg",
+  "bytes": 34719,
+  "sha256": "8bcf6f484e0ea8c03b70255563ec836479e203f7ea8d0fd544d8070f09f80b3e",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/02/All3-257x300.png",
+  "path": "wp-content/uploads/2024/02/All3-257x300.png",
+  "bytes": 40386,
+  "sha256": "caed6cef25e9436e90d8023e8fe4d06573d8f09b06428ad66ec647aa278b0775",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/happy-staff.jpg.webp",
+  "path": "wp-content/uploads/2022/07/happy-staff.jpg.webp",
+  "bytes": 12256,
+  "sha256": "f6c81e92e7a86e93155ddeed81224d00e3f7d32ef16246e021225d331bb7cf05",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fcoffee-services%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__fb516cdc",
+  "bytes": 2852,
+  "sha256": "d4d79ce84ae02163e3cd37d05f494c3c47afdbe533d84a7ad2e237ac31f0e64f",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/no-work-required.jpg",
+  "path": "wp-content/uploads/2022/07/no-work-required.jpg",
+  "bytes": 30088,
+  "sha256": "04a826976971fe85f338c126eecdf204f884875a6269caaaa43d2d8f0a6827b3",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fcoffee-services%2F",
+  "path": "wp-json/oembed/1.0/embed__36db43ac",
+  "bytes": 2652,
+  "sha256": "41db53d668449985c84b52431a49761a5399ba2087ce62485b2c4b37fd1f0e98",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/environment.jpg",
+  "path": "wp-content/uploads/2022/07/environment.jpg",
+  "bytes": 28861,
+  "sha256": "84817d55792662873fc3766a516875c73b7a1dfe1a149f1a096f14f2fd705d02",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/02/All3-257x300.png.webp",
+  "path": "wp-content/uploads/2024/02/All3-257x300.png.webp",
+  "bytes": 26474,
+  "sha256": "251b5a7cf37610146d5a38605d79583ef167f980372a89098271e72159dd328b",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/save-money.jpg.webp",
+  "path": "wp-content/uploads/2022/07/save-money.jpg.webp",
+  "bytes": 8716,
+  "sha256": "f0458e5ec0b4a1459a224a74f573969e9c55bf932d3486d09049476fbfa25f8c",
+  "type": "image/webp"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/save-money.jpg",
+  "path": "wp-content/uploads/2022/07/save-money.jpg",
+  "bytes": 27880,
+  "sha256": "2229592f8391d229701930a652ed1d2b32742824a47081d90ac1c4a8bf0dd03e",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2024/02/All3.png",
+  "path": "wp-content/uploads/2024/02/All3.png",
+  "bytes": 261002,
+  "sha256": "66b6df84dfbf2fcad6f2435a7015a007351d31304f86c1e7c6f79e49adbc6568",
+  "type": "image/png"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=475",
+  "path": "index.html__2b465c96",
+  "bytes": 160222,
+  "sha256": "b1ce4ce539a325784baf1317d55183a0358d014e07aac5aefac024f7b25c7da7",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fcontact%2F",
+  "path": "wp-json/oembed/1.0/embed__9cd7acf6",
+  "bytes": 2610,
+  "sha256": "12054a8a427d9b6003a4cdfcb7ebbd6aa720047e8d10129796bc04618563f857",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/475",
+  "path": "wp-json/wp/v2/pages/475",
+  "bytes": 26713,
+  "sha256": "4daf3a807bd7952bd8e062b74e1dfcfa682aa48b31dcf5cab0c035a32b64346a",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-475.css?ver=1795890898",
+  "path": "wp-content/uploads/elementor/css/post-475.css__55ebdae9",
+  "bytes": 2278,
+  "sha256": "98e60b62f3ed0a721b8c6dac35718e708c8e5370f8e4149b262380e168a9fee8",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Fcontact%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__feca0784",
+  "bytes": 2810,
+  "sha256": "1df4c45cd20999065d6816262792dba9d682d5f804b216bae5dbb7ff910d3dad",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Ffree-trial%2F&format=xml",
+  "path": "wp-json/oembed/1.0/embed__950cc70b",
+  "bytes": 2822,
+  "sha256": "187b31311b613a8f4d0008ddab7eedc51efc483bbf2146ac25874311ce4a8781",
+  "type": "text/xml; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/wp/v2/pages/1681",
+  "path": "wp-json/wp/v2/pages/1681",
+  "bytes": 31202,
+  "sha256": "e57976097386aa53c4f806073a5536d08eb97367516da40c7bde61cd820cae12",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fgetthisjustbrewed.com%2Ffree-trial%2F",
+  "path": "wp-json/oembed/1.0/embed__e6d49368",
+  "bytes": 2622,
+  "sha256": "e8f482fb57cea5db29ac9cff788624194ed8b05f62f4281e66ddaa15b274b443",
+  "type": "application/json; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/elementor/css/post-1681.css?ver=1795962697",
+  "path": "wp-content/uploads/elementor/css/post-1681.css__abc86e5f",
+  "bytes": 4153,
+  "sha256": "ddc0902cf52aa527c4de52505281631d9ee442e15ec6fff3981c240f4e6d85ee",
+  "type": "text/css"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/?p=1681",
+  "path": "index.html__a6b5a940",
+  "bytes": 164297,
+  "sha256": "bf1561bc7eb85275cf8ed7d755364446768df441e910e85dc2b6dc8c380d7d95",
+  "type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg?5.44.0",
+  "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg__94850f56",
+  "bytes": 354110,
+  "sha256": "841f4a90c2ed042964a8211e17aa042b868a987058d795569f80326018068d33",
+  "type": "image/svg+xml"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.44.0",
+  "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2__94850f56",
+  "bytes": 103532,
+  "sha256": "ab58800d46d800e6046d5d6797876d50d0afc8201a2268e64973601d657fce07",
+  "type": "font/woff2"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff?5.44.0",
+  "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff__94850f56",
+  "bytes": 127192,
+  "sha256": "36e25f8023279520c68105b1828b45ec7e593ad819d46cecc0c4fd06295978dc",
+  "type": "application/font-woff"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot?5.44.0",
+  "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot__94850f56",
+  "bytes": 231564,
+  "sha256": "c8fedb8ce5badf4fda94466b0cddace421629803c3bcd5dd2a1d3ec06d39ebd2",
+  "type": "application/vnd.ms-fontobject"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf?5.44.0",
+  "path": "wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf__94850f56",
+  "bytes": 231404,
+  "sha256": "75410ae23477f1eb226357328727b32d20ba4d7f4150ba02d4f600ad34c4d462",
+  "type": "application/x-font-ttf"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/marketing video.mp4",
+  "path": "wp-content/uploads/2025/12/marketing video.mp4",
+  "bytes": 74638256,
+  "sha256": "7d9b41b0d9d4e6ede97b119a52ae50b0690633f548d1f017e681ae01cf521f72",
+  "type": "media-library-original"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/video-thumbnail.jpg",
+  "path": "wp-content/uploads/2025/12/video-thumbnail.jpg",
+  "bytes": 68458,
+  "sha256": "22de185a47c073baed710556d67369df8427202333879f8630a848ab5577f6b0",
+  "type": "media-library-original"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/logo-colo.png",
+  "path": "wp-content/uploads/2025/12/logo-colo.png",
+  "bytes": 3821,
+  "sha256": "74739f6129c299aa28c0d1229215dcd37a224e0b886126a70fbe17951d3932dd",
+  "type": "media-library-original"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/10/AdobeStock_315403486.webp",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/Coffee-10.png",
+  "path": "wp-content/uploads/2022/07/Coffee-10.png",
+  "bytes": 10407,
+  "sha256": "850c7a8d2a2e6411557b298dfd5c3b04295bb6d43b3b013f401de765cfefb5de",
+  "type": "media-library-original"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2022/07/coffee-background.jpg",
+  "path": "wp-content/uploads/2022/07/coffee-background.jpg",
+  "bytes": 176910,
+  "sha256": "321ec7a32b54162a8d336775993241cb745c24e01ed71596fbd91cc91ec8023c",
+  "type": "media-library-original"
+ },
+ {
+  "url": "https://getthisjustbrewed.com/wp-content/uploads/2025/12/marketing video.mp4",
+  "path": "wp-content/uploads/2025/12/marketing video.mp4",
+  "bytes": 74638256,
+  "sha256": "7d9b41b0d9d4e6ede97b119a52ae50b0690633f548d1f017e681ae01cf521f72",
+  "type": "media-library-original"
+ }
+]
